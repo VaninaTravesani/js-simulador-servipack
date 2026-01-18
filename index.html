@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador ServiPack - Cotizador</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>ServiPack 🚚</h1>
+        <h2>Cotizador de Envíos</h2>
+    </header>
+<main>
+        <section id="form-container">
+            <form id="formulario-cotizacion">
+                <label for="destino">Destino:</label>
+                <input type="text" id="destino" placeholder="Ej: Rosario" required>
+
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso" min="1" placeholder="Ej: 5" required>
+
+                <label for="tipo">Tipo de Servicio:</label>
+                <select id="tipo">
+                    <option value="estandar">Estándar (3-5 días)</option>
+                    <option value="express">Express (24hs)</option>
+                </select>
+
+                <button type="submit">Cotizar Envío</button>
+            </form>
+        </section>
+
+        <section id="resultados">
+            <h3>Historial de Cotizaciones:</h3>
+            <div id="contenedor-cotizaciones">
+                </div>
+            <button id="btn-borrar" class="btn-danger">Borrar Historial</button>
+        </section>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
